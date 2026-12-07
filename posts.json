@@ -1,1 +1,55 @@
-[]
+[
+  {
+    "id": "capital-gains-tax-canada-2025",
+    "slug": "capital-gains-tax-canada-2025",
+    "title": "Capital Gains Tax in Canada: What Changed and What Didn't (2026 Update)",
+    "excerpt": "The proposed capital gains tax increase never took effect: half of a capital gain is still taxable. Here is what did change for business owners, and what Budget 2026 proposes.",
+    "content": "<h1>Capital Gains Tax in Canada: What Changed and What Didn't (2026 Update)</h1>\n<p>The capital gains tax increase that dominated headlines in 2024 never took effect. In Canada, half of a capital gain is still taxable, for individuals, corporations and trusts alike. What did change is narrower: a larger lifetime capital gains exemption for business owners and farmers, and a new exemption proposed in Budget 2026 that is not yet law. Here is what applies now, and what it means for your planning.</p>\n<h2>The proposed increase, and how it ended</h2>\n<p>Budget 2024 proposed raising the capital gains inclusion rate from one-half to two-thirds. For individuals, the higher rate would have applied to gains above $250,000 a year; for corporations and trusts, to every dollar of gain. The change was first set for June 25, 2024, and in January 2025 the federal government deferred it to January 1, 2026.</p>\n<p>On March 21, 2025, the government cancelled the increase outright, and Budget 2025 confirmed the cancellation in November 2025. No taxpayer ever paid tax at a two-thirds inclusion rate under this proposal.</p>\n<h2>The rule today: one-half of the gain is taxable</h2>\n<p>A capital gain is the amount by which what you receive for a property exceeds its adjusted cost base and selling costs. Half of that gain is included in income and taxed at your marginal rate.</p>\n<p>Example: you sell shares in a non-registered account in 2026 for a $400,000 gain. Your taxable capital gain is $200,000, whether or not the gain is above $250,000. Under the cancelled proposal it would have been $225,000, so planning that was built around the higher rate can be revisited.</p>\n<p>The same one-half rate applies to gains realized inside a corporation, which affects how owner-managers think about holding investments in a holding company versus personally.</p>\n<h2>What did change for business owners and farmers</h2>\n<p><strong>Lifetime capital gains exemption (LCGE).</strong> The exemption for qualified small business corporation shares and qualified farm or fishing property rose to $1.25 million for dispositions on or after June 25, 2024. That increase has been enacted, and indexing for inflation brings the limit to $1,275,000 for 2026. Shares must meet the qualifying tests, including holding-period and active-business asset tests, so eligibility should be confirmed well before a sale.</p>\n<p><strong>Canadian Entrepreneurs' Incentive: cancelled.</strong> This proposed reduced inclusion rate on up to $2 million of gains from selling qualifying business shares was cancelled in Budget 2025.</p>\n<p><strong>Canada Growth Incentive: proposed, not yet law.</strong> Budget 2026, tabled in November 2026, proposes a new exemption of up to $15 million of capital gains on qualifying shares of qualifying Canadian businesses issued on or after November 5, 2026, generally held for at least 36 months. It is a proposal until legislation passes, and the details may change.</p>\n<h2>Capital losses still work in your favour</h2>\n<p>Net capital losses can be applied against taxable capital gains of the three preceding years and of any future year. Selling an investment at a loss to offset gains can reduce tax, but the superficial loss rule denies the loss if you or an affiliated person buy the same or an identical property within 30 days before or after the sale and still hold it 30 days after.</p>\n<h2>Planning that still matters</h2>\n<ul>\n<li><strong>Use registered accounts first.</strong> Growth inside a TFSA is never taxed, and the 2026 TFSA dollar limit is $7,000. RRSPs defer tax until withdrawal.</li>\n<li><strong>Time large gains.</strong> Because a gain is taxed at your marginal rate in the year you realize it, spreading sales across years or realizing gains in a lower-income year can reduce the total tax.</li>\n<li><strong>Donate securities instead of cash.</strong> Gifting publicly listed securities that have risen in value to a registered charity can eliminate the tax on the gain while generating a donation credit for their full value.</li>\n<li><strong>Watch the alternative minimum tax.</strong> A very large gain in one year, including one sheltered by the LCGE, can trigger alternative minimum tax. Model the sale before you sign.</li>\n<li><strong>For owner-managers, plan the exit early.</strong> Keeping a corporation's shares eligible for the LCGE, an estate freeze, and family trust planning all take time to put in place and cannot be fixed in the month of a sale.</li>\n</ul>\n<h2>How BFC Tax Accountants can help</h2>\n<p>We help owner-managers of Canadian-controlled private corporations plan around capital gains: confirming LCGE eligibility, planning a sale or succession, and deciding what to hold personally or in a holding company. <a href=\"/contact\">Book a consultation</a> to review your situation.</p>\n<p><em>This article provides general information, not tax advice for your situation. Rules and proposals can change; consult an advisor before acting. Updated December 2026.</em></p>",
+    "date": "September 8, 2025",
+    "modified": "December 7, 2026",
+    "author": "BFC Tax Accountants",
+    "metaDescription": "Canada's capital gains inclusion rate increase was cancelled; the rate is still one-half. What changed: the $1.25M LCGE, and Budget 2026's proposed exemption.",
+    "keywords": [
+      "capital gains tax Canada",
+      "capital gains inclusion rate",
+      "lifetime capital gains exemption",
+      "Canada Growth Incentive",
+      "owner-manager tax planning"
+    ],
+    "categories": [
+      "Tax Planning"
+    ],
+    "tags": [
+      "capital gains",
+      "LCGE",
+      "owner-manager"
+    ],
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Capital Gains Tax in Canada: What Changed and What Didn't (2026 Update)",
+      "description": "Canada's capital gains inclusion rate increase was cancelled; the rate is still one-half.",
+      "author": {
+        "@type": "Organization",
+        "name": "BFC Tax Accountants"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "BFC Tax Accountants",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://bfc.tax/BFC_logo_black_back_800x800_1768067442925.png"
+        }
+      },
+      "datePublished": "September 8, 2025",
+      "dateModified": "December 7, 2026",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://bfc.tax/blog/capital-gains-tax-canada-2025"
+      }
+    },
+    "wordCount": 763,
+    "status": "published",
+    "publishAt": "2026-12-07T00:00:00-05:00"
+  }
+]
