@@ -51,5 +51,52 @@
     "wordCount": 763,
     "status": "published",
     "publishAt": "2026-12-07T00:00:00-05:00"
+  },
+  {
+    "id": "passive-income-small-business-deduction-grind",
+    "slug": "passive-income-small-business-deduction-grind",
+    "title": "The Passive Income Grind: How Investment Income Quietly Raises Your Corporation's Tax Rate",
+    "excerpt": "Investment income over $50,000 in your corporation shrinks next year's $500,000 small business limit. Here's what it costs in Ontario and what you can do.",
+    "content": "<h1>The Passive Income Grind: How Investment Income Quietly Raises Your Corporation's Tax Rate</h1>\n<p>If your corporation earns more than $50,000 a year from investments, part of next year's business income can lose the small business rate. CRA doesn't send a letter about it. It shows up as a higher tax bill on the T2.</p>\n<h2>What is the passive income grind?</h2>\n<p>A Canadian-controlled private corporation (CCPC) pays a low federal rate of 9% on its first $500,000 of active business income. That $500,000 is the business limit. Since 2019, the federal limit shrinks by $5 for every $1 of investment income above $50,000, and it is gone completely at $150,000.</p>\n<table><thead><tr><th>Investment income (prior year)</th><th>Federal business limit</th></tr></thead><tbody>\n<tr><td>$50,000 or less</td><td>$500,000</td></tr>\n<tr><td>$75,000</td><td>$375,000</td></tr>\n<tr><td>$100,000</td><td>$250,000</td></tr>\n<tr><td>$125,000</td><td>$125,000</td></tr>\n<tr><td>$150,000 or more</td><td>$0</td></tr>\n</tbody></table>\n<h2>Which income counts?</h2>\n<p>The measure is called adjusted aggregate investment income. It generally includes interest, rent from property that is not part of an active business, dividends from companies you don't control, and the taxable half of capital gains from investments. It generally leaves out:</p>\n<ul>\n<li>capital gains from selling assets used in your active business, or shares of a connected active company;</li>\n<li>dividends from companies you control (connected corporations);</li>\n<li>capital losses carried forward from other years.</li>\n</ul>\n<h2>It is based on last year's income</h2>\n<p>The grind for 2027 is based on investment income earned in the taxation year that ended in 2026. A large gain realized this December can cost you next year's small business rate.</p>\n<h2>It is added up across associated companies</h2>\n<p>If you own an operating company and a holding company, they are usually associated. Their investment income is added together, and the reduced limit is shared between them. Moving the portfolio to a holdco does not avoid the grind.</p>\n<h2>What it costs in Ontario</h2>\n<p>Ontario chose not to follow the federal grind, so Ontario's small business rate still applies to the first $500,000 even when the federal limit is reduced. Only the federal portion moves from 9% to 15%.</p>\n<p>From July 1, 2026, Ontario's small business rate is 2.2%, so active income inside the reduced limit is taxed at 11.2% combined, and active income that lost the federal limit is taxed at 17.2% (15% federal plus 2.2% Ontario). Tax years that straddle July 1, 2026 use a prorated Ontario rate.</p>\n<h2>A worked example</h2>\n<p>Maple Fabrication Inc. has a December 31 year-end and earns $500,000 of active business income in 2027. In 2026, its investment portfolio earned $100,000 of adjusted aggregate investment income.</p>\n<ol>\n<li>Reduction to the federal limit: 5 &times; ($100,000 &minus; $50,000) = $250,000.</li>\n<li>Federal business limit for 2027: $500,000 &minus; $250,000 = $250,000.</li>\n<li>The other $250,000 of active income pays 15% federal instead of 9%: $250,000 &times; 6% = <strong>$15,000 more federal tax</strong> in 2027.</li>\n</ol>\n<p>There is a partial offset. Income that loses the federal small business rate adds to the company's general rate income pool, so more of the dividends paid to the owner can later be designated as eligible dividends, which are taxed at a lower personal rate. In Ontario, this can make the grind cost less than the $15,000 suggests once the money reaches the owner. Run both sides before deciding.</p>\n<h2>When the grind doesn't matter</h2>\n<p>If the company's active business income is already below the reduced limit, the grind costs nothing. A company earning $200,000 of active income with a reduced limit of $250,000 still has all $200,000 taxed at the small business rate, because the small business deduction applies to the lower of the two. If you have associated companies, compare the reduced limit with the group's combined active income, since the group shares one limit.</p>\n<h2>What owners can do</h2>\n<ul>\n<li><strong>Favour growth over income in the portfolio.</strong> Gains count only when they are realized, so unrealized growth is not investment income. Dividends from public companies do count, though, so a low-turnover portfolio focused on growth rather than high-dividend stocks, bonds or GICs produces less of it each year.</li>\n<li><strong>Time the gains.</strong> Because the grind uses last year's investment income, a large gain hurts most when it is realized the year before a year of high active income. Where you can, realize big gains before a lower-income year, or in the same year as capital losses, which offset gains in the year they happen (losses carried in from other years do not).</li>\n<li><strong>Fund an individual pension plan.</strong> Contributions are deductible to the company and move money out of the corporate portfolio, and income earned inside the plan is not the company's investment income. An IPP needs T4 salary from the company, usually suits owners in their 40s or older, and has set-up and actuarial costs.</li>\n<li><strong>Consider corporate-owned permanent life insurance.</strong> Growth inside an exempt policy is not taxed each year and is not counted as investment income. When the insured person dies, the death benefit above the policy's adjusted cost basis is added to the capital dividend account and can be paid to shareholders tax-free. Premiums are not deductible, so this fits only where there is a real insurance need.</li>\n<li><strong>Pay out, then invest personally.</strong> Paying out surplus and investing it in your TFSA, or in your RRSP if you have room from salary, shrinks the corporate portfolio over time. It means paying personal tax now and giving up some deferral, so run the numbers first.</li>\n<li><strong>Look at the whole group.</strong> Associated companies share one business limit, and their investment income is added together. Moving investments to an associated holding company does not avoid the grind.</li>\n</ul>\n<h2>FAQ</h2>\n<h3>Does the grind change the tax on the investment income itself?</h3>\n<p>No. Investment income is taxed at its own rate in the corporation, with part refundable when dividends are paid. The grind only affects how much active business income gets the small business rate.</p>\n<h3>Is there a separate limit for big companies?</h3>\n<p>Yes. The business limit also shrinks when the associated group's taxable capital employed in Canada is between $10 million and $50 million. The larger of the two reductions applies.</p>\n<h3>Does Ontario's choice mean I can ignore it?</h3>\n<p>No. The federal increase still applies to Ontario companies.</p>\n<h2>Book a review</h2>\n<p>If your corporation has a growing investment account, a 30-minute review can show whether the grind will hit your 2027 return and which of the options above fit. <a href=\"https://bfc.tax/contact\">Book a planning review</a>.</p>\n<p><em>This article is general information, not tax, legal or financial advice for your situation.</em></p>",
+    "date": "December 9, 2026",
+    "modified": "December 9, 2026",
+    "author": "BFC Tax Accountants",
+    "metaDescription": "How investment income inside your corporation can shrink the $500,000 small business limit, what it costs in Ontario, and what owners can do about it.",
+    "keywords": [
+      "passive income grind",
+      "small business deduction",
+      "adjusted aggregate investment income",
+      "CCPC investment income",
+      "Ontario small business rate"
+    ],
+    "categories": [
+      "Tax Planning"
+    ],
+    "tags": [
+      "small business deduction",
+      "passive income",
+      "owner-manager"
+    ],
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "The Passive Income Grind: How Investment Income Quietly Raises Your Corporation's Tax Rate",
+      "description": "How investment income inside your corporation can shrink the $500,000 small business limit, what it costs in Ontario, and what owners can do about it.",
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "author": {
+        "@type": "Organization",
+        "name": "BFC Tax Accountants Inc."
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "BFC Tax Accountants Inc.",
+        "url": "https://bfc.tax"
+      },
+      "mainEntityOfPage": "https://bfc.tax/blog/passive-income-small-business-deduction-grind"
+    },
+    "wordCount": 1062,
+    "status": "published",
+    "publishAt": "2026-12-09T08:00:00-05:00"
   }
 ]
